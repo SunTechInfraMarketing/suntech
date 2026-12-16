@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local secrets and settings
+.env
+.env.*
+!.env.example
+
+# Local tooling
+.vercel/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Confidential source data; keep local and do not publish
+/projects_raw.json

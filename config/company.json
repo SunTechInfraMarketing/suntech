@@ -1,0 +1,19 @@
+{
+  "_about": "Company identity and contact details. The single place to change a phone number, address or listing detail; every page, the footer and the structured data (JSON-LD) read from here.",
+  "legal_name": "Suntech Infra Solutions Limited",
+  "short_name": "Suntech Infra",
+  "descriptor": "Building foundations to structure solutions provider",
+  "founded_year": 2009,
+  "founded_place": "New Delhi",
+  "listing": {"exchange": "NSE", "symbol": "SUNTECH", "board": "NSE Emerge", "listed_on": "2 July 2025", "isin": "INE0SGZ01016", "cin": null,
+              "quote_url": "https://www.nseindia.com/get-quotes/equity?symbol=SUNTECH"},
+  "address": {"street": "604–606, NDM-2, Netaji Subhash Place, Pitampura", "city": "New Delhi", "pin": "110034", "country": "IN"},
+  "phones": {"main": "+91 11 4705 7766", "plant": "+91 98110 30939"},
+  "email": "info@suntechinfra.com",
+  "domain": "https://www.suntechinfra.com",
+  "social": [
+    {"name": "LinkedIn", "url": "https://www.linkedin.com/company/suntech-infra-ltd/posts/"},
+    {"name": "YouTube", "url": null},
+    {"name": "Instagram", "url": null}
+  ]
+}

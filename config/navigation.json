@@ -1,0 +1,497 @@
+{
+  "_about": "Header mega-menu and footer link columns. 'path' is relative to the site root ('' = home); '#anchor' allowed. '$from' fills a column from the content data (expertise, case_studies, equipment_categories) so new pages appear automatically.",
+  "header": [
+    {
+      "label": "Expertise",
+      "path": "expertise/",
+      "columns": [
+        {
+          "heading": "Engineering services",
+          "links": {
+            "$from": "expertise"
+          }
+        }
+      ],
+      "feature": {
+        "image": "rig-bucket-closeup.jpg",
+        "title": "Not sure which method fits?",
+        "text": "Send us your soil report and drawings.",
+        "button": "Discuss a project",
+        "path": "request-a-quote/"
+      }
+    },
+    {
+      "label": "Projects",
+      "path": "projects/",
+      "columns": [
+        {
+          "heading": "Browse",
+          "links": [
+            {
+              "label": "All projects",
+              "path": "projects/",
+              "note": "Register with map and filters"
+            },
+            {
+              "label": "Refinery and petrochemical",
+              "path": "projects/#sector-refinery",
+              "note": ""
+            },
+            {
+              "label": "Power",
+              "path": "projects/#sector-power",
+              "note": ""
+            },
+            {
+              "label": "Buildings and housing",
+              "path": "projects/#sector-building",
+              "note": ""
+            },
+            {
+              "label": "Industrial",
+              "path": "projects/#sector-industrial",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "heading": "Case studies",
+          "links": {
+            "$from": "case_studies",
+            "limit": 6
+          }
+        }
+      ],
+      "feature": {
+        "image": "mundra.jpg",
+        "title": "Our largest single order",
+        "text": "8,941 piles in 8 months at Mundra.",
+        "button": "Read the case study",
+        "path": "projects/mundra-green-pvc/"
+      }
+    },
+    {
+      "label": "Equipment",
+      "path": "equipment-rentals/",
+      "columns": [
+        {
+          "heading": "Equipment rental",
+          "links": [
+            {
+              "label": "Rental catalogue",
+              "path": "equipment-rentals/#catalogue",
+              "note": "On hire with a skilled operator"
+            },
+            {
+              "label": "Download the catalogue",
+              "path": "equipment-rentals/#download",
+              "note": "PDF, 14 pages"
+            },
+            {
+              "$from": "equipment_categories"
+            }
+          ]
+        },
+        {
+          "heading": "Work job fleet",
+          "links": [
+            {
+              "label": "Fleet overview",
+              "path": "equipment-rentals/work-job-fleet/",
+              "note": "Machines behind our own projects"
+            },
+            {
+              "label": "Lifting",
+              "path": "equipment-rentals/work-job-fleet/#lifting",
+              "note": ""
+            },
+            {
+              "label": "Earthmoving",
+              "path": "equipment-rentals/work-job-fleet/#earthmoving",
+              "note": ""
+            },
+            {
+              "label": "Concreting",
+              "path": "equipment-rentals/work-job-fleet/#concreting",
+              "note": ""
+            },
+            {
+              "label": "Power and water",
+              "path": "equipment-rentals/work-job-fleet/#power",
+              "note": ""
+            },
+            {
+              "label": "Transport",
+              "path": "equipment-rentals/work-job-fleet/#transport",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "feature": {
+        "image": "operator-excavator.jpg",
+        "title": "Need a machine on site?",
+        "text": "Tell us the machine, site and start date.",
+        "button": "Check availability",
+        "path": "equipment-rentals/#availability"
+      }
+    },
+    {
+      "label": "How we work",
+      "path": "how-we-work/",
+      "columns": [
+        {
+          "heading": "How we work",
+          "links": [
+            {
+              "label": "Project lifecycle",
+              "path": "how-we-work/",
+              "note": "From enquiry to handover"
+            },
+            {
+              "label": "Safety and training",
+              "path": "how-we-work/safety/",
+              "note": "HSE systems, inductions, toolbox talks"
+            },
+            {
+              "label": "Quality management",
+              "path": "how-we-work/quality/",
+              "note": "Labs, testing, records"
+            },
+            {
+              "label": "Sustainability",
+              "path": "how-we-work/sustainability/",
+              "note": "Environment and resources"
+            }
+          ]
+        },
+        {
+          "heading": "Techniques",
+          "links": [
+            {
+              "label": "All techniques",
+              "path": "how-we-work/techniques/",
+              "note": "How each method works"
+            },
+            {
+              "label": "Bored cast-in-situ piles",
+              "path": "how-we-work/techniques/bored-cast-in-situ-piles/",
+              "note": ""
+            },
+            {
+              "label": "Diaphragm walls",
+              "path": "how-we-work/techniques/diaphragm-walls/",
+              "note": ""
+            },
+            {
+              "label": "Pile load testing",
+              "path": "how-we-work/techniques/pile-load-testing/",
+              "note": ""
+            },
+            {
+              "label": "Pile integrity testing",
+              "path": "how-we-work/techniques/pile-integrity-testing/",
+              "note": ""
+            },
+            {
+              "label": "Stone and sand columns",
+              "path": "how-we-work/techniques/stone-and-sand-columns/",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "feature": {
+        "image": "fire-training.jpg",
+        "title": "Safety comes first",
+        "text": "How we plan and run safe sites.",
+        "button": "See our safety system",
+        "path": "how-we-work/safety/"
+      }
+    },
+    {
+      "label": "About us",
+      "path": "",
+      "columns": [
+        {
+          "heading": "About the company",
+          "links": [
+            {
+              "label": "Who we are",
+              "path": "",
+              "note": ""
+            },
+            {
+              "label": "History and milestones",
+              "path": "company/history/",
+              "note": ""
+            },
+            {
+              "label": "Leadership and management",
+              "path": "company/leadership/",
+              "note": ""
+            },
+            {
+              "label": "Our people",
+              "path": "company/our-people/",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "heading": "Relationships",
+          "links": [
+            {
+              "label": "Clients and partners",
+              "path": "company/clients/",
+              "note": ""
+            },
+            {
+              "label": "News and stories",
+              "path": "company/news/",
+              "note": ""
+            },
+            {
+              "label": "Press releases",
+              "path": "company/press-releases/",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "heading": "Work with us",
+          "links": [
+            {
+              "label": "Careers",
+              "path": "company/careers/",
+              "note": ""
+            },
+            {
+              "label": "Register as a vendor",
+              "path": "company/vendor-registration/",
+              "note": ""
+            },
+            {
+              "label": "Contact us",
+              "path": "company/contact/",
+              "note": ""
+            },
+            {
+              "label": "Corporate governance",
+              "path": "company/governance/",
+              "note": ""
+            },
+            {
+              "label": "Policies and compliance",
+              "path": "company/policies/",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "feature": {
+        "image": "team-four.jpg",
+        "title": "{metric:professionals} professionals",
+        "text": "Engineers, operators and site teams.",
+        "button": "Meet the leadership",
+        "path": "company/leadership/"
+      }
+    },
+    {
+      "label": "Investors",
+      "path": "investors/",
+      "columns": [
+        {
+          "heading": "Reports and results",
+          "links": [
+            {
+              "label": "Investor overview",
+              "path": "investors/",
+              "note": "{listing}"
+            },
+            {
+              "label": "Annual reports",
+              "path": "investors/annual-reports/",
+              "note": ""
+            },
+            {
+              "label": "Financial results",
+              "path": "investors/financial-results/",
+              "note": ""
+            },
+            {
+              "label": "Presentations and calls",
+              "path": "investors/presentations/",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "heading": "Shareholders",
+          "links": [
+            {
+              "label": "Shareholding",
+              "path": "investors/shareholding/",
+              "note": ""
+            },
+            {
+              "label": "Announcements and disclosures",
+              "path": "investors/announcements/",
+              "note": ""
+            },
+            {
+              "label": "AGM and governance filings",
+              "path": "investors/governance/",
+              "note": ""
+            },
+            {
+              "label": "Investor contacts",
+              "path": "investors/contacts/",
+              "note": ""
+            }
+          ]
+        }
+      ],
+      "feature": {
+        "image": "lab-interior.jpg",
+        "title": "Annual Report 2025–26",
+        "text": "Filed with NSE on 20 July 2026.",
+        "button": "Open the report",
+        "path": "investors/annual-reports/"
+      }
+    }
+  ],
+  "footer": {
+    "tagline": "{descriptor}. {listing}.",
+    "columns": [
+      {
+        "heading": "Expertise",
+        "links": {
+          "$from": "expertise"
+        }
+      },
+      {
+        "heading": "Equipment",
+        "links": [
+          {
+            "label": "Equipment rental",
+            "path": "equipment-rentals/#catalogue"
+          },
+          {
+            "label": "Work job fleet",
+            "path": "equipment-rentals/work-job-fleet/"
+          },
+          {
+            "label": "Catalogue (PDF)",
+            "path": "equipment-rentals/#download"
+          },
+          {
+            "label": "Piling rigs",
+            "path": "equipment-rentals/piling-rigs/"
+          },
+          {
+            "label": "Cranes",
+            "path": "equipment-rentals/crawler-cranes/"
+          },
+          {
+            "label": "Boom placers",
+            "path": "equipment-rentals/concrete-boom-placers/"
+          },
+          {
+            "label": "Diaphragm wall grabs",
+            "path": "equipment-rentals/diaphragm-wall-grabs/"
+          }
+        ]
+      },
+      {
+        "heading": "How We Work",
+        "links": [
+          {
+            "label": "Project lifecycle",
+            "path": "how-we-work/"
+          },
+          {
+            "label": "Safety and training",
+            "path": "how-we-work/safety/"
+          },
+          {
+            "label": "Quality",
+            "path": "how-we-work/quality/"
+          },
+          {
+            "label": "Sustainability",
+            "path": "how-we-work/sustainability/"
+          }
+        ]
+      },
+      {
+        "heading": "Company",
+        "links": [
+          {
+            "label": "Who we are",
+            "path": ""
+          },
+          {
+            "label": "Projects",
+            "path": "projects/"
+          },
+          {
+            "label": "News",
+            "path": "company/news/"
+          },
+          {
+            "label": "Careers",
+            "path": "company/careers/"
+          },
+          {
+            "label": "Register as a vendor",
+            "path": "company/vendor-registration/"
+          },
+          {
+            "label": "Contact us",
+            "path": "company/contact/"
+          }
+        ]
+      },
+      {
+        "heading": "Investors",
+        "links": [
+          {
+            "label": "Annual reports",
+            "path": "investors/annual-reports/"
+          },
+          {
+            "label": "Financial results",
+            "path": "investors/financial-results/"
+          },
+          {
+            "label": "Announcements",
+            "path": "investors/announcements/"
+          },
+          {
+            "label": "Shareholding",
+            "path": "investors/shareholding/"
+          },
+          {
+            "label": "Investor contacts",
+            "path": "investors/contacts/"
+          }
+        ]
+      }
+    ],
+    "base_links": [
+      {
+        "label": "Policies",
+        "path": "company/policies/"
+      },
+      {
+        "label": "Search",
+        "path": "search/"
+      },
+      {
+        "label": "Sitemap",
+        "path": "sitemap/"
+      }
+    ]
+  }
+}

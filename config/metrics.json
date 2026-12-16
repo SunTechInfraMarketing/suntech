@@ -1,0 +1,119 @@
+{
+  "_about": "Company figures shown on the website. One entry per figure; the hero, the 'Our work at scale' band and the page text all read from here. Rule (15 Dec 2026): where two sources disagree, publish the smaller figure, rounded down, and record the other value under 'conflicts' until it is verified.",
+  "rounding": "Display values are rounded DOWN to 'round_to' (never up). Derived figures are computed at build time.",
+  "metrics": {
+    "piles_installed": {
+      "value": 200000,
+      "suffix": "+",
+      "unit": "",
+      "label": "piles and counting",
+      "round_to": 1000,
+      "source": "Management figure, 14 Dec 2026"
+    },
+    "projects_completed": {
+      "value": 200,
+      "suffix": "+",
+      "unit": "",
+      "label": "completed projects",
+      "round_to": 10,
+      "source": "suntechinfra.com, Dec 2026",
+      "conflicts": [
+        {
+          "value": 430,
+          "source": "Management figure, 14 Dec 2026"
+        },
+        {
+          "value": 68,
+          "source": "Project map",
+          "ignored": "Subset only: completed projects that have map coordinates, not a total"
+        }
+      ]
+    },
+    "concrete_m3": {
+      "value": 1050000,
+      "suffix": "+",
+      "unit": "m³",
+      "label": "cubic metres of concrete",
+      "round_to": 50000,
+      "source": "suntechinfra.com, Dec 2026",
+      "conflicts": [
+        {
+          "value": 1800000,
+          "source": "Management figure, 14 Dec 2026"
+        }
+      ]
+    },
+    "piling_running_m": {
+      "value": 1550000,
+      "suffix": "+",
+      "unit": "m",
+      "label": "running metres of piling",
+      "round_to": 50000,
+      "source": "suntechinfra.com, Dec 2026",
+      "conflicts": [
+        {
+          "value": 41000,
+          "source": "Management figure, 14 Dec 2026",
+          "ignored": "Not credible: 200,000 piles at typical lengths give far more running metres; confirm with management"
+        }
+      ]
+    },
+    "steel_t": {
+      "value": 100000,
+      "suffix": "+",
+      "unit": "t",
+      "label": "tonnes of steel fabricated",
+      "round_to": 10000,
+      "source": "suntechinfra.com, Dec 2026"
+    },
+    "professionals": {
+      "value": 750,
+      "suffix": "+",
+      "unit": "",
+      "label": "professionals",
+      "round_to": 50,
+      "source": "Confirmed by Suntech, 15 Dec 2026 (company profile 2025 said 650)"
+    },
+    "equipment_units": {
+      "value": 150,
+      "suffix": "+",
+      "unit": "",
+      "label": "owned equipment units",
+      "round_to": 50,
+      "source": "Confirmed by Suntech, 15 Dec 2026"
+    },
+    "piles_per_year": {
+      "derived": "piles_installed / years_operating",
+      "suffix": "+",
+      "unit": "/ yr",
+      "label": "piles a year, on average",
+      "round_to": 1000,
+      "source": "Derived: piles_installed divided by full years since founding"
+    }
+  },
+  "scale_band": [
+    "piling_running_m",
+    "steel_t",
+    "professionals",
+    "equipment_units"
+  ],
+  "track_record": {
+    "_about": "Home hero, Track record slide. Labels here are the slide's own wording; the numbers come from the metrics above.",
+    "hero": "piles_installed",
+    "hero_label": "piles and counting",
+    "stats": [
+      {
+        "metric": "projects_completed",
+        "label": "Completed projects"
+      },
+      {
+        "metric": "concrete_m3",
+        "label": "m³ of concrete placed"
+      },
+      {
+        "metric": "piles_per_year",
+        "label": "Piles a year, on average"
+      }
+    ]
+  }
+}

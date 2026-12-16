@@ -1,0 +1,9 @@
+{
+  "_about": "Default SEO and sharing settings. Page-specific titles and descriptions stay with each page in main.py.",
+  "site_name": "Suntech Infra",
+  "title_separator": " | ",
+  "home_title": "Suntech Infra | Piling, foundation engineering, civil works and equipment rental in India",
+  "home_description": "{legal_name} ({listing}): bored piling, diaphragm walls, ground improvement, civil works and heavy equipment rental with operators across India since {founded}.",
+  "default_og_image": "img/fleet-wide.jpg",
+  "locale": "en_IN"
+}

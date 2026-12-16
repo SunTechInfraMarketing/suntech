@@ -1,0 +1,23 @@
+{
+  "_about": "Build-wide switches. Booleans only; change and rebuild.",
+  "feature_flags": {
+    "immersive_home": true
+  },
+  "copyright_year": 2026,
+  "output_dir": "site",
+  "preserved_dirs": [
+    "img",
+    "assets",
+    "docs"
+  ],
+  "forms": {
+    "_about": "Where the website forms send their data. null = preview mode (nothing is sent; the visitor sees a 'not connected yet' note). Set endpoint to the backend base URL; each form POSTs to <endpoint>/<form name> as multipart/form-data with the fields in config/contracts/forms.schema.json. Never put API keys here: this file ends up in the public website.",
+    "endpoint": null,
+    "names": {
+      "quote": "quote_request",
+      "contact": "contact_message",
+      "vendor": "vendor_registration",
+      "hire": "equipment_availability"
+    }
+  }
+}

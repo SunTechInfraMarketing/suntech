@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.suntechinfra.com/contracts/forms.schema.json",
+  "title": "Suntech Infra website form submissions",
+  "description": "The data contract between the website forms and whichever backend receives them. The forms do not send anywhere yet (audit item F1); a backend must accept exactly these fields. tests/test_contracts.py checks that every built form matches this file, so a field cannot be renamed on one side only.",
+  "$defs": {
+    "contact_person": {
+      "type": "object",
+      "properties": {
+        "name":    {"type": "string", "minLength": 2, "maxLength": 120},
+        "company": {"type": "string", "minLength": 2, "maxLength": 160},
+        "phone":   {"type": "string", "pattern": "^[+0-9 ()-]{8,20}$"},
+        "email":   {"type": "string", "format": "email", "maxLength": 254}
+      },
+      "required": ["name", "company", "phone", "email"]
+    }
+  },
+  "forms": {
+    "quote_request": {
+      "page": "request-a-quote/",
+      "allOf": [{"$ref": "#/$defs/contact_person"}],
+      "properties": {
+        "service":  {"type": "string", "minLength": 1, "description": "One of the expertise names, or 'Equipment rental'"},
+        "location": {"type": "string", "minLength": 2, "maxLength": 160},
+        "scope":    {"type": ["string", "null"], "maxLength": 4000},
+        "files":    {"type": ["array", "null"], "items": {"type": "string", "description": "Uploaded file reference"}}
+      },
+      "required": ["service", "location"]
+    },
+    "contact_message": {
+      "page": "company/contact/",
+      "allOf": [{"$ref": "#/$defs/contact_person"}],
+      "properties": {
+        "topic":   {"type": "string", "minLength": 1},
+        "message": {"type": "string", "minLength": 2, "maxLength": 4000}
+      },
+      "required": ["topic", "message"]
+    },
+    "vendor_registration": {
+      "page": "company/vendor-registration/",
+      "allOf": [{"$ref": "#/$defs/contact_person"}],
+      "properties": {
+        "category": {"type": "string", "minLength": 1},
+        "city":     {"type": "string", "minLength": 2, "maxLength": 120},
+        "website":  {"type": ["string", "null"], "format": "uri"},
+        "supply":   {"type": "string", "minLength": 2, "maxLength": 4000},
+        "profile":  {"type": ["string", "null"], "description": "Uploaded company profile reference"}
+      },
+      "required": ["category", "city", "supply"]
+    },
+    "equipment_availability": {
+      "page": "equipment-rentals/<family>/",
+      "allOf": [{"$ref": "#/$defs/contact_person"}],
+      "properties": {
+        "equipment": {"type": "string", "minLength": 1},
+        "quantity":  {"type": "integer", "minimum": 1},
+        "location":  {"type": "string", "minLength": 2, "maxLength": 160},
+        "start":     {"type": "string", "format": "date"},
+        "duration":  {"type": ["string", "null"]}
+      },
+      "required": ["equipment", "quantity", "location", "start"]
+    }
+  }
+}
